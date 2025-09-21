@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./style/style.css" />
+  <title>Electronic</title>
+</head>
+
+<body class="body">
+  <header>
+    <nav class="nav">
+      <svg class="svg" xmlns="http://www.w3.org/2000/svg" width="64" height="64" fill="currentColor"
+        viewBox="0 0 24 24">
+        <!--Boxicons v3.0 https://boxicons.com | License  https://docs.boxicons.com/free-->
+        <path class="b"
+          d="m20,14h-5v-1h4c1.1,0,2-.9,2-2v-7c0-1.1-.9-2-2-2H5c-1.1,0-2,.9-2,2v7c0,1.1.9,2,2,2h4v1h-5c-1.1,0-2,.9-2,2v4c0,1.1.9,2,2,2h16c1.1,0,2-.9,2-2v-4c0-1.1-.9-2-2-2Zm-15-3v-7h14v7s-14,0-14,0Zm-1,9v-4h16v4s-16,0-16,0Z">
+        </path>
+        <path class="b" d="M6 17H14V19H6z"></path>
+        <path class="b" d="M17 17A1 1 0 1 0 17 19 1 1 0 1 0 17 17z"></path>
+      </svg>
+      <button class="burger-btn">&#9776;</button>
+      <ul class="nav-list">
+        <li class="nav-list-element add-btn">
+          <a href="./card_add.html">Добавление карточек</a>
+        </li>
+        <li class="nav-list-element"><a href="">Корзина</a></li>
+        <li class="nav-list-element"><a href="">Название</a></li>
+      </ul>
+      <input type="search" name="user-search" id="search" class="search" placeholder="Введите название блюда" />
+      <button class="search-btn">Искать</button>
+    </nav>
+  </header>
+  <main>
+    <aside>
+      <article class="left-bar">
+        <div class="left-bar-container">
+          <ul class="left-bar-dropdown-list" id="left-bar-dropdown-list">
+            <div class="dropdown-body">
+              <button class="dropdown-btn">
+                Главa<img class="dropdown-svg" id="dropdown-svg" src="./image/Vector 1.svg" alt="" />
+              </button>
+              <ul class="dropdown-list">
+                <li class="left-bar-list-element">
+                  <a href="#chapter1">Ссылка1</a>
+                </li>
+                <li class="left-bar-list-element"><a href="#">Ссылка2</a></li>
+                <li class="left-bar-list-element"><a href="#">Ссылка3</a></li>
+              </ul>
+            </div>
+            <div class="dropdown-body">
+              <button class="dropdown-btn">
+                Главa<img class="dropdown-svg" id="dropdown-svg" src="./image/Vector 1.svg" alt="" />
+              </button>
+              <ul class="dropdown-list">
+                <li class="left-bar-list-element"><a href="#">Ссылка4</a></li>
+                <li class="left-bar-list-element"><a href="#">Ссылка5</a></li>
+                <li class="left-bar-list-element"><a href="#">Ссылка6</a></li>
+              </ul>
+            </div>
+            <div class="dropdown-body">
+              <button class="dropdown-btn">
+                Главa<img class="dropdown-svg" id="dropdown-svg" src="./image/Vector 1.svg" alt="" />
+              </button>
+              <ul class="dropdown-list">
+                <li class="left-bar-list-element"><a href="#">Ссылка</a></li>
+                <li class="left-bar-list-element"><a href="#">Ссылка</a></li>
+                <li class="left-bar-list-element"><a href="#">Ссылка</a></li>
+              </ul>
+            </div>
+            <div class="dropdown-body">
+              <button class="dropdown-btn">
+                Главa<img class="dropdown-svg" id="dropdown-svg" src="./image/Vector 1.svg" alt="" />
+              </button>
+              <ul class="dropdown-list">
+                <li class="left-bar-list-element"><a href="#">Ссылка</a></li>
+                <li class="left-bar-list-element"><a href="#">Ссылка</a></li>
+                <li class="left-bar-list-element"><a href="#">Ссылка</a></li>
+              </ul>
+            </div>
+            <div class="dropdown-body">
+              <button class="dropdown-btn">
+                Главa<img class="dropdown-svg" id="dropdown-svg" src="./image/Vector 1.svg" alt="" />
+              </button>
+              <ul class="dropdown-list">
+                <li class="left-bar-list-element"><a href="#">Ссылка</a></li>
+                <li class="left-bar-list-element"><a href="#">Ссылка</a></li>
+                <li class="left-bar-list-element"><a href="#">Ссылка</a></li>
+              </ul>
+            </div>
+            <div class="dropdown-body">
+              <button class="dropdown-btn">
+                Главa<img class="dropdown-svg" id="dropdown-svg" src="./image/Vector 1.svg" alt="" />
+              </button>
+              <ul class="dropdown-list">
+                <li class="left-bar-list-element"><a href="#">Ссылка</a></li>
+                <li class="left-bar-list-element"><a href="#">Ссылка</a></li>
+                <li class="left-bar-list-element"><a href="#">Ссылка</a></li>
+              </ul>
+            </div>
+          </ul>
+        </div>
+      </article>
+    </aside>
+    <section class="main">
+      <p>Глава1</p>
+
+      <section class="chapter" id="chapter1" data-page="chapter2">
+        <article class="card" id="card1">
+          <div class="card-body">
+            <div class="img">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2WVTS1_5sjNp3bpQpv_6HnoDPlx2WO9pmkw&s"
+                alt="Фото товара" />
+            </div>
+            <div class="info">
+              <div class="names costs">
+                <p class="name">Name</p>
+                <p class="cost">Cost</p>
+              </div>
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              Reprehenderit facilis quibusdam
+            </div>
+            <div class="buy">
+              <button class="buy-btn">Купить</button>
+              <button class="basket-btn">В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="card">
+          <div class="card-body">
+            <div class="img">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2WVTS1_5sjNp3bpQpv_6HnoDPlx2WO9pmkw&s"
+                alt="Фото товара" />
+            </div>
+            <div class="info">
+              <div class="names costs">
+                <p class="name">Name</p>
+                <p class="cost">Cost</p>
+              </div>
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              Reprehenderit facilis quibusdam
+            </div>
+            <div class="buy">
+              <button class="buy-btn">Купить</button>
+              <button class="basket-btn">В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="card">
+          <div class="card-body">
+            <div class="img">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2WVTS1_5sjNp3bpQpv_6HnoDPlx2WO9pmkw&s"
+                alt="Фото товара" />
+            </div>
+            <div class="info">
+              <div class="names costs">
+                <p class="name">Name</p>
+                <p class="cost">Cost</p>
+              </div>
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              Reprehenderit facilis quibusdam
+            </div>
+            <div class="buy">
+              <button class="buy-btn">Купить</button>
+              <button class="basket-btn">В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="card">
+          <div class="card-body">
+            <div class="img">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2WVTS1_5sjNp3bpQpv_6HnoDPlx2WO9pmkw&s"
+                alt="Фото товара" />
+            </div>
+            <div class="info">
+              <div class="names costs">
+                <p class="name">Name</p>
+                <p class="cost">Cost</p>
+              </div>
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              Reprehenderit facilis quibusdam
+            </div>
+            <div class="buy">
+              <button class="buy-btn">Купить</button>
+              <button class="basket-btn">В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="card">
+          <div class="card-body">
+            <div class="img">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2WVTS1_5sjNp3bpQpv_6HnoDPlx2WO9pmkw&s"
+                alt="Фото товара" />
+            </div>
+            <div class="info">
+              <div class="names costs">
+                <p class="name">Name</p>
+                <p class="cost">Cost</p>
+              </div>
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              Reprehenderit facilis quibusdam
+            </div>
+            <div class="buy">
+              <button class="buy-btn">Купить</button>
+              <button class="basket-btn">В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="card">
+          <div class="card-body">
+            <div class="img">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2WVTS1_5sjNp3bpQpv_6HnoDPlx2WO9pmkw&s"
+                alt="Фото товара" />
+            </div>
+            <div class="info">
+              <div class="names costs">
+                <p class="name">Name</p>
+                <p class="cost">Cost</p>
+              </div>
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              Reprehenderit facilis quibusdam
+            </div>
+            <div class="buy">
+              <button class="buy-btn">Купить</button>
+              <button class="basket-btn">В корзину</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </section>
+  </main>
+  <footer></footer>
+  <script src="./basket.js"></script>
+  <script src="./main.js"></script>
+</body>
+
+</html>

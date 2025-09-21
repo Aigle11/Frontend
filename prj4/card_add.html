@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style/card_add.css" />
+    <title>Add card</title>
+  </head>
+
+  <body>
+    <main>
+      <section class="main">
+        <div class="main-body">
+          <form action="./main.js" method="post" id="form">
+            <h2>Create card</h2>
+            <div class="img">
+              <label for="img" id="label">Img url: </label>
+              <input
+                type="url"
+                name="img"
+                id="img"
+                class="img-input card-input"
+                placeholder="Enter the img url"
+                autocomplete="off"
+                required
+              />
+            </div>
+            <div class="name">
+              <label for="name" id="label">Card name: </label>
+              <input
+                type="text"
+                name="name"
+                id="name"
+                class="name-input card-input"
+                placeholder="Enter the card name"
+                autocomplete="off"
+                required
+              />
+            </div>
+            <div class="cost">
+              <label for="cost" id="label">Card cost: </label>
+              <input
+                type="text"
+                name="cost"
+                id="cost"
+                class="cost-input card-input"
+                placeholder="Enter the card cost"
+                autocomplete="off"
+                required
+              />
+            </div>
+            <div class="description">
+              <label for="description" id="label" >Card description: </label>
+              <input
+                type="text"
+                name="description"
+                id="description"
+                class="card-description card-input"
+                placeholder="Enter the card description"
+                autocomplete="off"
+                required
+              />
+            </div>
+            <button type="submit" class="post-btn">Post</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <script src="./main.js"></script>
+    <script src="./card_add.js"></script>
+  </body>
+</html>
